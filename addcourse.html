@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="add-course-header">
+         <h1> Add Course </h1>
+        <p>Fill out the form below to add a new course.</p>
+    </header>
+    <nav class="add-course-nav">
+        <a href="index.html" title="go back to home page">Home</a>
+        <a href="mycourses.html" title="go to see your courses">My Courses</a>
+        <a href="contactus.html" title="go to contact us page">Contact Us</a>
+    </nav>
+    <form class="form">
+        <label for="courseName">Course Name:</label><br>
+        <input type="text" name="courseName" required placeholder="e.g., Internet Technology"><br>
+        <label for ="hoursCredit">Hours Credit:</label><br>
+        <input type="number" name="hoursCredit" min="0" max="3" required ><br>
+        <label for ="instructor">Instructor:</label><br>
+        <input type="text" name="instructor" required ><br>
+        <label for="notice">Notice:</label><br>
+        <textarea name="notice" placeholder="Enter any additional information about the course..."></textarea><br>
+        <input type="submit" value="Add Course">
+        <input type="reset" value="Reset Form">
+    </form>
+
+
+    
+</body>
+</html>
